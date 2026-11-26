@@ -1,0 +1,17 @@
+{
+  "files": [
+    "docs/content-assets.json",
+    "docs/cpc_directory_guide_builder-brochure.htm",
+    "docs/en.html",
+    "docs/files/cpc_directory_guide_builder-brochure.htm",
+    "docs/files/depth_lifter_learning_page.html",
+    "docs/files/learn.htm",
+    "docs/images/favicon-icon.png",
+    "docs/images/logo-logo.png",
+    "docs/images/poster-cpc-directory-guide-builder-poster.webp",
+    "docs/images/splash-cpc-directory-guide-builder-splash.webp",
+    "docs/index.html",
+    "docs/styles.css"
+  ],
+  "managed_by": "CPC GitHub Code Publisher"
+}
